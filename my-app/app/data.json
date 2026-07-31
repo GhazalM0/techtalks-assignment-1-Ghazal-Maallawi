@@ -1,0 +1,119 @@
+{
+  "communities": [
+    {
+      "id": "comm-101",
+      "name": "Frontend Wizards",
+      "slug": "frontend-wizards",
+      "description": "A hub for Web Development, React, Vue, CSS architecture, and modern UI/UX principles.",
+      "category": "Web Development",
+      "memberCount": 14250,
+      "createdAt": "2023-01-15T08:30:00Z",
+      "tags": ["react", "typescript", "tailwind", "css"]
+    },
+    {
+      "id": "comm-102",
+      "name": "Systems & Rust",
+      "slug": "systems-rust",
+      "description": "Deep dives into low-level programming, memory safety, OS development, and high-performance Rust.",
+      "category": "Systems Programming",
+      "memberCount": 8920,
+      "createdAt": "2023-03-22T14:10:00Z",
+      "tags": ["rust", "c-plus-plus", "performance", "wasm"]
+    },
+    {
+      "id": "comm-103",
+      "name": "AI & ML Builders",
+      "slug": "ai-ml-builders",
+      "description": "Discussing LLMs, neural networks, PyTorch workflows, and practical AI application development.",
+      "category": "Artificial Intelligence",
+      "memberCount": 21040,
+      "createdAt": "2023-08-05T11:00:00Z",
+      "tags": ["python", "pytorch", "llm", "ai"]
+    }
+  ],
+  "developers": [
+    {
+      "id": "dev-001",
+      "username": "alex_codes",
+      "fullName": "Alex Rivera",
+      "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Alex",
+      "bio": "Senior Frontend Engineer passionate about accessibility and web performance.",
+      "role": "Full Stack Developer",
+      "skills": ["TypeScript", "React", "Next.js", "GraphQL"],
+      "joinedCommunities": ["comm-101", "comm-103"],
+      "stats": {
+        "reputation": 3420,
+        "postsCount": 18
+      },
+      "createdAt": "2023-02-10T10:00:00Z"
+    },
+    {
+      "id": "dev-002",
+      "username": "rustafarian",
+      "fullName": "Elena Rostova",
+      "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Elena",
+      "bio": "Low-level system architect. Memory safety advocate. Rust lover.",
+      "role": "Systems Engineer",
+      "skills": ["Rust", "C++", "WebAssembly", "Linux"],
+      "joinedCommunities": ["comm-102"],
+      "stats": {
+        "reputation": 5120,
+        "postsCount": 24
+      },
+      "createdAt": "2023-04-01T16:45:00Z"
+    },
+    {
+      "id": "dev-003",
+      "username": "sam_ai",
+      "fullName": "Samir Chen",
+      "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Samir",
+      "bio": "Building fine-tuned open-source models & modern Web APIs.",
+      "role": "AI Engineer",
+      "skills": ["Python", "PyTorch", "FastAPI", "Docker"],
+      "joinedCommunities": ["comm-101", "comm-103"],
+      "stats": {
+        "reputation": 1890,
+        "postsCount": 11
+      },
+      "createdAt": "2023-09-12T09:15:00Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "post-501",
+      "communityId": "comm-101",
+      "authorId": "dev-001",
+      "title": "Optimizing React Server Components for High-Traffic Applications",
+      "slug": "optimizing-react-server-components",
+      "content": "React Server Components (RSC) drastically reduce client-side JavaScript, but misconfiguring data fetching boundaries can lead to subtle performance bottlenecks. Here is how we managed caching strategies...",
+      "tags": ["react", "nextjs", "performance"],
+      "upvotes": 142,
+      "commentCount": 23,
+      "publishedAt": "2024-03-01T14:20:00Z"
+    },
+    {
+      "id": "post-502",
+      "communityId": "comm-102",
+      "authorId": "dev-002",
+      "title": "Why We Ported Our Core Node Engine to Rust",
+      "slug": "why-we-ported-node-engine-to-rust",
+      "content": "Garbage collection pauses were causing 99th-percentile latency spikes in our real-time streaming services. Here is a step-by-step postmortem of migrating our hot code paths to Rust...",
+      "tags": ["rust", "nodejs", "performance"],
+      "upvotes": 389,
+      "commentCount": 57,
+      "publishedAt": "2024-03-04T09:10:00Z"
+    },
+    {
+      "id": "post-503",
+      "communityId": "comm-103",
+      "authorId": "dev-003",
+      "title": "Getting Started with Local LLM Inference using PyTorch and Ollama",
+      "slug": "getting-started-local-llm-inference",
+      "content": "You don't always need cloud APIs for standard text classification tasks. Running 7B models locally on consumer GPUs is fast and keeps customer data completely private...",
+      "tags": ["python", "ai", "llm"],
+      "upvotes": 95,
+      "commentCount": 14,
+      "publishedAt": "2024-03-07T18:00:00Z"
+    }
+  ]
+}
